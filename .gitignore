@@ -34,7 +34,7 @@ ios/App/App.xcworkspace/
 # ── Contenu web (recréé par scripts/www.mjs depuis app-web/ et icones/) ─
 /www/
 
-# ── Capacitor (régénéré par npx cap sync depuis www/) ─────────────────
+# ── Capacitor (régénéré par npm run sync depuis www/) ─────────────────
 android/app/src/main/assets/public/
 android/app/src/main/assets/capacitor.config.json
 android/app/src/main/assets/capacitor.plugins.json

@@ -17,9 +17,9 @@ Prochain événement, Agenda du jour, À rendre, Progression, Semaine fixe, Sema
 | `app-web/` | L'app web, sous-module du dépôt [Brightspace_agenda](https://github.com/nidobyte-fr/Brightspace_agenda) |
 | `icones/` | Icônes propres à Android, et leurs sources |
 | `android/` | Projet Android : widgets, notifications, version |
-| `scripts/www.mjs` | Assemble `www/` à partir de `app-web/` et `icones/`, à chaque `npx cap sync` |
+| `scripts/www.mjs` | Assemble `www/` à partir de `app-web/` et `icones/`, avec `npm run sync` |
 
-**Aucune modification de l'app ne se fait ici** : elle se fait dans Brightspace_agenda. `www/` est recréé à chaque construction.
+**Aucune modification de l'app ne se fait ici** : elle se fait dans Brightspace_agenda. `www/` est recréé par `npm run sync`.
 
 ## Construire en local
 
@@ -27,10 +27,10 @@ Prochain événement, Agenda du jour, À rendre, Progression, Semaine fixe, Sema
 git clone --recurse-submodules https://github.com/nidobyte-fr/Brightspace_agenda.APK
 cd Brightspace_agenda.APK
 npm ci
-npx cap sync android
+npm run sync
 ```
 
-Puis ouvrir `android/` dans Android Studio. Sur un clone existant : `git submodule update --init` après chaque `git pull`.
+Puis ouvrir `android/` dans Android Studio. Sur un clone existant : `git submodule update --init` puis `npm run sync` après chaque `git pull`.
 
 ## Publier une version
 

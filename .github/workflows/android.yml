@@ -31,7 +31,7 @@
 # La production n'est jamais publiée automatiquement.
 
 # Le contenu web vient du sous-module app-web (Brightspace_agenda), copié dans
-# www/ par scripts/www.mjs au moment de « cap sync ».
+# www/ par scripts/www.mjs (npm run sync).
 
 name: Android
 
@@ -75,7 +75,7 @@ jobs:
       - name: Dépendances
         run: npm ci
       - name: Synchroniser le projet Android
-        run: npx cap sync android
+        run: npm run sync
       - name: Build
         working-directory: android
         run: |
@@ -118,7 +118,7 @@ jobs:
         if: env.HAS_KEY == 'true'
         run: |
           npm ci
-          npx cap sync android
+          npm run sync
       - name: Build signé
         if: env.HAS_KEY == 'true'
         working-directory: android

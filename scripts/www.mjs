@@ -1,4 +1,4 @@
-// Prépare www/ (contenu web de l'application) avant chaque « npx cap sync ».
+// Prépare www/ (contenu web de l'application) (appelé par « npm run sync »).
 // L'app vient du sous-module app-web (nidobyte-fr/Brightspace_agenda), les
 // icônes de icones/. Ne rien modifier dans www/ : le dossier est recréé.
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync } from 'node:fs';

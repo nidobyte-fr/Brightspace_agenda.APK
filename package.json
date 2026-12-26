@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "capacitor:copy:before": "node scripts/www.mjs"
+    "sync": "node scripts/www.mjs && cap sync android"
   },
   "dependencies": {
     "@capacitor/android": "^9.0.0",
