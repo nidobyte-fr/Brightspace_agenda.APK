@@ -28,3 +28,10 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+  # Contenu web : propose la dernière version de Brightspace_agenda (branche main)
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    target-branch: master
