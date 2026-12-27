@@ -34,8 +34,8 @@ Puis ouvrir `android/` dans Android Studio. Sur un clone existant : `git submodu
 
 ## Publier une version
 
-1. Mettre à jour l'app web : fusionner la PR hebdomadaire de Dependabot, ou `git submodule update --remote app-web`
-2. Augmenter `versionCode` et `versionName` dans `android/app/build.gradle`
+1. Si besoin, mettre à jour l'app web : fusionner la PR hebdomadaire de Dependabot, ou `git submodule update --remote app-web`
+2. Dans `android/app/build.gradle`, augmenter `versionCode` de 1 et choisir le `versionName` (`x.y.z`, distinct de la version de l'app web)
 3. Compléter `CHANGELOG.md` et `android/release-notes/fr-FR.txt`
 4. Fusionner dans `master`
 
