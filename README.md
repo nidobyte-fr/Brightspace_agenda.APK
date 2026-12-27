@@ -35,11 +35,11 @@ Puis ouvrir `android/` dans Android Studio. Sur un clone existant : `git submodu
 ## Publier une version
 
 1. Si besoin, mettre à jour l'app web : fusionner la PR hebdomadaire de Dependabot, ou `git submodule update --remote app-web`
-2. Dans `android/app/build.gradle`, augmenter `versionCode` de 1 et choisir le `versionName` (`x.y.z`, distinct de la version de l'app web)
+2. Dans `android/app/build.gradle`, augmenter `versionCode` de 1 (le build, obligatoire à chaque envoi) et, si l'utilisateur doit voir une différence, `versionName` (`x.y.z`, distinct de la version de l'app web)
 3. Compléter `CHANGELOG.md` et `android/release-notes/fr-FR.txt`
 4. Fusionner dans `master`
 
-Chaque nouveau `versionName` crée une Release GitHub **en brouillon** et part sur la piste de test du Play Store. Sans nouveau `versionName`, rien n'est publié. L'application est payante : ne pas publier ces brouillons. La mise en production se fait dans la Play Console.
+Chaque nouveau `versionCode` crée une Release GitHub **en brouillon** (`v1.3.0-6` pour la version 1.3.0, build 6) et part sur la piste de test du Play Store. Sans nouveau `versionCode`, rien n'est publié. Une version peut avoir plusieurs builds. L'application est payante : ne pas publier ces brouillons. La mise en production se fait dans la Play Console.
 
 Les secrets et variables attendus sont décrits en tête du [workflow](.github/workflows/android.yml).
 
